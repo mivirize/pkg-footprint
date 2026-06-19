@@ -1,0 +1,38 @@
+{
+  "name": "pkg-footprint",
+  "version": "1.0.0",
+  "description": "Peek at an npm package's install size before you add it. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "pkg-footprint": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "npm",
+    "package-size",
+    "bundle-size",
+    "devtools",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "author": "mivirize",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ]
+}
